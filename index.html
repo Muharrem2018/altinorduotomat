@@ -4,9 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Altınordu Otomat | KKTC Otomat Hizmetleri</title>
+<title>Altınordu Otomat | KKTC Atıştırmalık ve İçecek Otomat Hizmetleri</title>
 
 <meta name="description" content="KKTC genelinde atıştırmalık, gazlı içecek, su, soğuk çay, meyve suyu ve kahve otomatları için profesyonel kurulum, dolum ve teknik servis hizmetleri.">
+
+<link rel="icon" href="favicon.png">
 
 <style>
 
@@ -55,7 +57,7 @@ padding:20px 0;
 
 .logo{
 font-size:28px;
-font-weight:bold;
+font-weight:700;
 color:var(--navy);
 }
 
@@ -75,6 +77,10 @@ color:var(--navy);
 font-weight:600;
 }
 
+nav a:hover{
+color:var(--gold);
+}
+
 .hamburger{
 display:none;
 font-size:30px;
@@ -84,20 +90,36 @@ cursor:pointer;
 }
 
 .hero{
-background:linear-gradient(rgba(11,31,58,.92),rgba(11,31,58,.92));
+background:
+linear-gradient(
+rgba(11,31,58,.80),
+rgba(11,31,58,.80)
+),
+url('hero-final.jpg');
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
 color:white;
-padding:140px 20px;
+padding:160px 20px;
 text-align:center;
+min-height:85vh;
+
+display:flex;
+align-items:center;
+justify-content:center;
 }
 
 .hero h1{
-font-size:58px;
+font-size:64px;
 line-height:1.1;
 margin-bottom:25px;
+font-weight:800;
 }
 
 .hero p{
-max-width:900px;
+max-width:850px;
 margin:auto;
 font-size:20px;
 margin-bottom:35px;
@@ -111,15 +133,19 @@ color:white;
 text-decoration:none;
 border-radius:8px;
 font-weight:bold;
-transition:.3s;
+position:relative;
+overflow:hidden;
+transition:.35s;
+box-shadow:0 8px 25px rgba(200,155,60,.35);
 }
 
 .btn:hover{
 transform:translateY(-4px);
+box-shadow:0 12px 35px rgba(200,155,60,.5);
 }
 
 .section{
-padding:80px 0;
+padding:90px 0;
 }
 
 .section-title{
@@ -140,6 +166,16 @@ background:white;
 padding:30px;
 border-radius:10px;
 box-shadow:0 4px 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card:first-child{
+border-top:5px solid var(--gold);
+transform:scale(1.03);
 }
 
 .card h3{
@@ -174,13 +210,22 @@ text-align:center;
 max-width:900px;
 margin:auto;
 font-size:20px;
+line-height:1.9;
 }
 
 footer{
 background:var(--navy);
 color:white;
-padding:50px 20px;
+padding:60px 20px;
 text-align:center;
+}
+
+footer h3{
+margin-bottom:15px;
+}
+
+footer p{
+margin-bottom:8px;
 }
 
 .whatsapp{
@@ -192,290 +237,3 @@ color:white;
 padding:16px 24px;
 border-radius:50px;
 text-decoration:none;
-font-weight:bold;
-}
-
-@media(max-width:768px){
-
-.hero h1{
-font-size:38px;
-}
-
-.hero p{
-font-size:18px;
-}
-
-.stats-grid{
-grid-template-columns:repeat(2,1fr);
-}
-
-.hamburger{
-display:block;
-}
-
-nav{
-display:none;
-position:absolute;
-top:80px;
-left:0;
-width:100%;
-background:white;
-}
-
-nav.active{
-display:block;
-}
-
-nav ul{
-flex-direction:column;
-gap:0;
-}
-
-nav ul li{
-border-bottom:1px solid #eee;
-}
-
-nav ul li a{
-display:block;
-padding:15px;
-}
-
-}
-
-</style>
-</head>
-
-<body>
-
-<header>
-
-<div class="container navbar">
-
-<div class="logo">
-ALTINORDU <span>OTOMAT</span>
-</div>
-
-<button class="hamburger" id="hamburger">
-☰
-</button>
-
-<nav id="navMenu">
-
-<ul>
-<li><a href="#anasayfa">Ana Sayfa</a></li>
-<li><a href="#hizmetler">Hizmetlerimiz</a></li>
-<li><a href="#kurumsal">Kurumsal</a></li>
-<li><a href="#iletisim">İletişim</a></li>
-
-<li>
-<a href="https://wa.me/905391090006" target="_blank">
-WhatsApp
-</a>
-</li>
-
-</ul>
-
-</nav>
-
-</div>
-
-</header>
-
-<section class="hero" id="anasayfa">
-
-<div class="container">
-
-<h1>
-Kesintisiz Hizmet,<br>
-Profesyonel Otomat Çözümleri
-</h1>
-
-<p>
-Altınordu Otomat Gıda Ticaret Sanayi Ltd. olarak KKTC genelinde atıştırmalık ürün, gazlı içecek, su, soğuk çay, meyve suyu ve kahve otomatları için kurulum, dolum ve teknik servis hizmetleri sunuyoruz.
-</p>
-
-<a href="https://wa.me/905391090006" class="btn" target="_blank">
-WhatsApp İletişim
-</a>
-
-</div>
-
-</section>
-
-<section class="section" id="hizmetler">
-
-<div class="container">
-
-<h2 class="section-title">
-Hizmetlerimiz
-</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>🍫 Atıştırmalık Otomatları</h3>
-<p>Çikolata, cips, bisküvi, kek, gofret, kraker ve günlük tüketim ürünleri.</p>
-</div>
-
-<div class="card">
-<h3>🥤 Soğuk İçecek Otomatları</h3>
-<p>Gazlı içecekler, su, soğuk çaylar ve meyve suları.</p>
-</div>
-
-<div class="card">
-<h3>🚚 Düzenli Dolum</h3>
-<p>Planlı ve kesintisiz dolum organizasyonu.</p>
-</div>
-
-<div class="card">
-<h3>🔧 Teknik Servis</h3>
-<p>Bakım ve teknik destek hizmetleri.</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="stats">
-
-<div class="container">
-
-<div class="stats-grid">
-
-<div>
-<h2>KKTC</h2>
-<p>Geneli Hizmet</p>
-</div>
-
-<div>
-<h2>7/24</h2>
-<p>Takip</p>
-</div>
-
-<div>
-<h2>%100</h2>
-<p>Planlı Dolum</p>
-</div>
-
-<div>
-<h2>Kurumsal</h2>
-<p>Çözüm</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="section gray" id="kurumsal">
-
-<div class="container">
-
-<h2 class="section-title">
-Kurumsal Çözüm Ortağınız
-</h2>
-
-<p class="premium">
-
-Altınordu Otomat Gıda Ticaret Sanayi Ltd. olarak kamu kurumları, eğitim kuruluşları, fabrikalar, oteller ve işletmeler için profesyonel otomat çözümleri sunuyoruz.
-
-Kurulum, ürün tedariği, düzenli dolum ve teknik servis süreçlerini profesyonel operasyon anlayışıyla yönetiyoruz.
-
-</p>
-
-</div>
-
-</section>
-
-<section class="section">
-
-<div class="container">
-
-<h2 class="section-title">
-Operasyon Gücümüz
-</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>📦 Stok Takibi</h3>
-<p>Ürün sürekliliğinin profesyonel yönetimi.</p>
-</div>
-
-<div class="card">
-<h3>🚚 Planlı Dolum</h3>
-<p>Periyodik dolum ziyaretleri.</p>
-</div>
-
-<div class="card">
-<h3>🔧 Teknik Servis</h3>
-<p>Hızlı müdahale ve bakım.</p>
-</div>
-
-<div class="card">
-<h3>🏢 Kurumsal Operasyon</h3>
-<p>Her müşteriye özel planlama.</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="section" id="iletisim">
-
-<div class="container">
-
-<h2 class="section-title">
-İletişim
-</h2>
-
-<p style="text-align:center;">
-📧 muhasebe@altinorduotomat.com
-</p>
-
-<p style="text-align:center;margin-top:15px;">
-📱 +90 539 109 00 06
-</p>
-
-</div>
-
-</section>
-
-<footer>
-
-<p>
-Altınordu Otomat Gıda Ticaret Sanayi Ltd.
-</p>
-
-<p>
-muhasebe@altinorduotomat.com
-</p>
-
-</footer>
-
-<a href="https://wa.me/905391090006"
-target="_blank"
-class="whatsapp">
-
-WhatsApp
-
-</a>
-
-<script>
-
-const hamburger=document.getElementById('hamburger');
-const nav=document.getElementById('navMenu');
-
-hamburger.addEventListener('click',()=>{
-nav.classList.toggle('active');
-});
-
-</script>
-
-</body>
-</html>
