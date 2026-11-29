@@ -32,6 +32,7 @@ body{
 font-family:Arial,Helvetica,sans-serif;
 line-height:1.7;
 color:#333;
+background:#fff;
 }
 
 .container{
@@ -52,17 +53,12 @@ z-index:999;
 display:flex;
 justify-content:space-between;
 align-items:center;
-padding:20px 0;
+padding:15px 0;
 }
 
-.logo{
-font-size:28px;
-font-weight:700;
-color:var(--navy);
-}
-
-.logo span{
-color:var(--gold);
+.logo img{
+height:70px;
+display:block;
 }
 
 nav ul{
@@ -75,6 +71,7 @@ nav a{
 text-decoration:none;
 color:var(--navy);
 font-weight:600;
+transition:.3s;
 }
 
 nav a:hover{
@@ -83,17 +80,18 @@ color:var(--gold);
 
 .hamburger{
 display:none;
-font-size:30px;
+font-size:32px;
 background:none;
 border:none;
 cursor:pointer;
+color:var(--navy);
 }
 
 .hero{
 background:
 linear-gradient(
-rgba(11,31,58,.80),
-rgba(11,31,58,.80)
+rgba(11,31,58,.82),
+rgba(11,31,58,.82)
 ),
 url('hero-final.jpg');
 
@@ -101,14 +99,15 @@ background-size:cover;
 background-position:center;
 background-repeat:no-repeat;
 
-color:white;
+color:#fff;
 padding:160px 20px;
-text-align:center;
-min-height:85vh;
+min-height:80vh;
 
 display:flex;
 align-items:center;
 justify-content:center;
+
+text-align:center;
 }
 
 .hero h1{
@@ -129,19 +128,16 @@ margin-bottom:35px;
 display:inline-block;
 padding:16px 36px;
 background:var(--gold);
-color:white;
+color:#fff;
 text-decoration:none;
 border-radius:8px;
 font-weight:bold;
-position:relative;
-overflow:hidden;
-transition:.35s;
+transition:.3s;
 box-shadow:0 8px 25px rgba(200,155,60,.35);
 }
 
 .btn:hover{
 transform:translateY(-4px);
-box-shadow:0 12px 35px rgba(200,155,60,.5);
 }
 
 .section{
@@ -159,23 +155,20 @@ margin-bottom:50px;
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
 gap:25px;
+align-items:stretch;
 }
 
 .card{
-background:white;
+background:#fff;
 padding:30px;
-border-radius:10px;
+border-radius:12px;
 box-shadow:0 4px 15px rgba(0,0,0,.08);
 transition:.3s;
+height:100%;
 }
 
 .card:hover{
 transform:translateY(-5px);
-}
-
-.card:first-child{
-border-top:5px solid var(--gold);
-transform:scale(1.03);
 }
 
 .card h3{
@@ -202,13 +195,13 @@ text-align:center;
 
 .stats h2{
 color:var(--gold);
-font-size:40px;
+font-size:42px;
 }
 
 .premium{
-text-align:center;
 max-width:900px;
 margin:auto;
+text-align:center;
 font-size:20px;
 line-height:1.9;
 }
@@ -216,12 +209,13 @@ line-height:1.9;
 footer{
 background:var(--navy);
 color:white;
-padding:60px 20px;
 text-align:center;
+padding:60px 20px;
 }
 
 footer h3{
 margin-bottom:15px;
+font-size:24px;
 }
 
 footer p{
@@ -248,6 +242,14 @@ transform:translateY(-4px) scale(1.05);
 
 @media(max-width:768px){
 
+.logo img{
+height:55px;
+}
+
+.hero{
+padding:120px 20px;
+}
+
 .hero h1{
 font-size:38px;
 }
@@ -267,10 +269,11 @@ display:block;
 nav{
 display:none;
 position:absolute;
-top:80px;
+top:85px;
 left:0;
 width:100%;
 background:white;
+box-shadow:0 4px 10px rgba(0,0,0,.08);
 }
 
 nav.active{
@@ -303,7 +306,7 @@ padding:15px;
 <div class="container navbar">
 
 <div class="logo">
-🦁 ALTINORDU <span>OTOMAT</span>
+<img src="ALTINORDU_LOGO.png" alt="Altınordu Otomat Logo">
 </div>
 
 <button class="hamburger" id="hamburger">
@@ -343,7 +346,7 @@ Profesyonel Otomat Çözümleri
 Altınordu Otomat Gıda Ticaret Sanayi Ltd. olarak KKTC genelinde atıştırmalık ürün, gazlı içecek, su, soğuk çay, meyve suyu ve kahve otomatları için kurulum, dolum ve teknik servis hizmetleri sunuyoruz.
 </p>
 
-<a href="https://wa.me/905391090006" class="btn" target="_blank">
+<a href="https://wa.me/905391090006" target="_blank" class="btn">
 WhatsApp İletişim
 </a>
 
@@ -369,179 +372,12 @@ WhatsApp İletişim
 <div class="card">
 <h3>🥤 Soğuk İçecek Otomatları</h3>
 <p>
-Gazlı içecekler, su, soğuk çaylar ve meyve suları.
+Gazlı içecekler, su, soğuk çaylar ve meyve suları için güvenilir otomat çözümleri sunuyoruz.
 </p>
 </div>
 
 <div class="card">
-<h3>🚚 Düzenli Dolum</h3>
+<h3>🚚 Düzenli Dolum ve Ürün Tedariği</h3>
 <p>
-Planlı ve kesintisiz dolum organizasyonu.
+Planlı ziyaretler ve stok takibi ile kesintisiz ürün sürekliliği sağlıyoruz.
 </p>
-</div>
-
-<div class="card">
-<h3>🔧 Teknik Servis</h3>
-<p>
-Bakım ve teknik destek hizmetleri.
-</p>
-</div>
-
-<div class="card">
-<h3>☕ Kahve Otomatları</h3>
-<p>
-Kurumsal alanlar için sıcak içecek çözümleri.
-</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="stats">
-
-<div class="container">
-
-<div class="stats-grid">
-
-<div>
-<h2>KKTC</h2>
-<p>Geneli Hizmet</p>
-</div>
-
-<div>
-<h2>7/24</h2>
-<p>Operasyon Takibi</p>
-</div>
-
-<div>
-<h2>%100</h2>
-<p>Planlı Dolum</p>
-</div>
-
-<div>
-<h2>Kurumsal</h2>
-<p>Çözüm Ortağı</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="section gray" id="kurumsal">
-
-<div class="container">
-
-<h2 class="section-title">
-Kurumsal Çözüm Ortağınız
-</h2>
-
-<p class="premium">
-Altınordu Otomat Gıda Ticaret Sanayi Ltd. olarak kamu kurumları, eğitim kuruluşları, fabrikalar, oteller ve işletmeler için profesyonel otomat çözümleri sunuyoruz. Kurulum, ürün tedariği, düzenli dolum ve teknik servis süreçlerini profesyonel operasyon anlayışıyla yönetiyoruz.
-</p>
-
-</div>
-
-</section>
-
-<section class="section">
-
-<div class="container">
-
-<h2 class="section-title">
-Operasyon Gücümüz
-</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>📦 Stok Takibi</h3>
-<p>Ürün sürekliliğinin profesyonel yönetimi.</p>
-</div>
-
-<div class="card">
-<h3>🚚 Planlı Dolum</h3>
-<p>Periyodik dolum ziyaretleri.</p>
-</div>
-
-<div class="card">
-<h3>🔧 Teknik Servis</h3>
-<p>Hızlı müdahale ve bakım.</p>
-</div>
-
-<div class="card">
-<h3>🏢 Kurumsal Operasyon</h3>
-<p>Her müşteriye özel planlama.</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="section" id="iletisim">
-
-<div class="container">
-
-<h2 class="section-title">
-İletişim
-</h2>
-
-<p style="text-align:center;">
-✉️ muhasebe@altinorduotomat.com
-</p>
-
-<p style="text-align:center;margin-top:15px;">
-📱 +90 539 109 00 06
-</p>
-
-</div>
-
-</section>
-
-<footer>
-
-<h3>
-ALTINORDU OTOMAT
-</h3>
-
-<p>
-Altınordu Otomat Gıda Ticaret Sanayi Ltd.
-</p>
-
-<p>
-KKTC Genelinde Profesyonel Otomat Hizmetleri
-</p>
-
-<p>
-✉️ muhasebe@altinorduotomat.com
-</p>
-
-<p>
-📱 +90 539 109 00 06
-</p>
-
-</footer>
-
-<a href="https://wa.me/905391090006"
-target="_blank"
-class="whatsapp">
-WhatsApp
-</a>
-
-<script>
-const hamburger=document.getElementById('hamburger');
-const nav=document.getElementById('navMenu');
-
-hamburger.addEventListener('click',()=>{
-nav.classList.toggle('active');
-});
-</script>
-
-</body>
-</html>
