@@ -71,14 +71,16 @@ object-fit:contain;
 
 nav ul{
 display:flex;
+align-items:center;
 list-style:none;
-gap:25px;
+gap:22px;
 }
 
 nav a{
 text-decoration:none;
 color:var(--navy);
 font-weight:600;
+font-size:15px;
 transition:.3s;
 }
 
@@ -148,6 +150,24 @@ box-shadow:0 8px 25px rgba(200,155,60,.35);
 transform:translateY(-4px);
 }
 
+.btn-outline{
+display:inline-block;
+margin-top:18px;
+padding:10px 22px;
+border:2px solid var(--navy);
+color:var(--navy);
+text-decoration:none;
+border-radius:6px;
+font-weight:700;
+font-size:14px;
+transition:.3s;
+}
+
+.btn-outline:hover{
+background:var(--navy);
+color:#fff;
+}
+
 .section{
 padding:90px 0;
 }
@@ -156,7 +176,15 @@ padding:90px 0;
 font-size:40px;
 text-align:center;
 color:var(--navy);
-margin-bottom:50px;
+margin-bottom:15px;
+}
+
+.section-subtitle{
+text-align:center;
+max-width:750px;
+margin:0 auto 50px auto;
+color:#666;
+font-size:18px;
 }
 
 .cards{
@@ -182,6 +210,129 @@ transform:translateY(-5px);
 .card h3{
 color:var(--navy);
 margin-bottom:15px;
+}
+
+/* Makine Modelleri Vitrini */
+.machines-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.machine-card{
+background:#fff;
+border-radius:14px;
+overflow:hidden;
+box-shadow:0 6px 22px rgba(0,0,0,.08);
+border:1px solid #eee;
+display:flex;
+flex-direction:column;
+transition:.3s;
+}
+
+.machine-card:hover{
+transform:translateY(-6px);
+box-shadow:0 12px 30px rgba(0,0,0,.13);
+}
+
+.machine-img{
+width:100%;
+height:300px;
+background:#f2f3f5;
+display:flex;
+align-items:center;
+justify-content:center;
+overflow:hidden;
+}
+
+.machine-img img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+.machine-body{
+padding:28px;
+flex:1;
+display:flex;
+flex-direction:column;
+justify-content:space-between;
+}
+
+.machine-badge{
+display:inline-block;
+background:rgba(200,155,60,.15);
+color:#9A721E;
+font-size:12px;
+font-weight:700;
+padding:4px 12px;
+border-radius:20px;
+margin-bottom:12px;
+width:fit-content;
+}
+
+.machine-body h3{
+color:var(--navy);
+font-size:22px;
+margin-bottom:12px;
+}
+
+.machine-features{
+list-style:none;
+margin-top:15px;
+padding-top:15px;
+border-top:1px solid #eee;
+font-size:15px;
+color:#555;
+}
+
+.machine-features li{
+margin-bottom:6px;
+}
+
+.machine-features li::before{
+content:"✓ ";
+color:var(--gold);
+font-weight:bold;
+}
+
+/* Hizmet Verilen Sektörler (3x2 Dengeli Düzen) */
+.sectors-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+}
+
+.sector-card{
+background:#fff;
+padding:30px 26px;
+border-radius:12px;
+border-left:4px solid var(--gold);
+box-shadow:0 4px 15px rgba(0,0,0,.06);
+transition:.3s;
+}
+
+.sector-card:hover{
+transform:translateY(-4px);
+box-shadow:0 8px 22px rgba(0,0,0,.1);
+}
+
+.sector-icon{
+font-size:36px;
+margin-bottom:14px;
+display:block;
+}
+
+.sector-card h3{
+color:var(--navy);
+font-size:20px;
+margin-bottom:10px;
+}
+
+.sector-card p{
+font-size:15px;
+color:#555;
 }
 
 .gray{
@@ -214,6 +365,41 @@ font-size:20px;
 line-height:1.9;
 }
 
+.contact-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+max-width:1000px;
+margin:auto;
+}
+
+.contact-card{
+background:#fff;
+padding:30px 25px;
+border-radius:12px;
+text-align:center;
+border-top:4px solid var(--gold);
+box-shadow:0 4px 15px rgba(0,0,0,.05);
+}
+
+.contact-card h3{
+color:var(--navy);
+margin-bottom:12px;
+font-size:20px;
+}
+
+.contact-card a{
+color:#333;
+text-decoration:none;
+font-weight:600;
+font-size:17px;
+transition:.3s;
+}
+
+.contact-card a:hover{
+color:var(--gold);
+}
+
 footer{
 background:var(--navy);
 color:white;
@@ -227,12 +413,17 @@ font-size:24px;
 }
 
 footer p{
-margin-bottom:8px;
+margin-bottom:10px;
 }
 
 footer a{
 color:white;
 text-decoration:none;
+transition:.3s;
+}
+
+footer a:hover{
+color:var(--gold);
 }
 
 .whatsapp{
@@ -247,6 +438,7 @@ text-decoration:none;
 font-weight:bold;
 box-shadow:0 5px 15px rgba(0,0,0,.25);
 transition:.3s;
+z-index:998;
 }
 
 .whatsapp:hover{
@@ -269,6 +461,10 @@ font-size:38px;
 
 .hero p{
 font-size:18px;
+}
+
+.section-title{
+font-size:32px;
 }
 
 .stats-grid{
@@ -295,6 +491,7 @@ display:block;
 
 nav ul{
 flex-direction:column;
+align-items:stretch;
 gap:0;
 }
 
@@ -324,7 +521,7 @@ padding:15px;
 </a>
 </div>
 
-<button class="hamburger" id="hamburger">
+<button class="hamburger" id="hamburger" aria-label="Menü">
 ☰
 </button>
 
@@ -332,7 +529,9 @@ padding:15px;
 
 <ul>
 <li><a href="#anasayfa">Ana Sayfa</a></li>
+<li><a href="#makineler">Makinelerimiz</a></li>
 <li><a href="#hizmetler">Hizmetlerimiz</a></li>
+<li><a href="#sektorler">Sektörler</a></li>
 <li><a href="#kurumsal">Kurumsal</a></li>
 <li><a href="#iletisim">İletişim</a></li>
 <li>
@@ -369,205 +568,69 @@ WhatsApp İletişim
 
 </section>
 
-<section class="section" id="hizmetler">
+<section class="section" id="makineler">
 
 <div class="container">
 
-<h2 class="section-title">Hizmetlerimiz</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>🍫 Atıştırmalık Otomatları</h3>
-<p>
-Çikolata, cips, bisküvi, kek, gofret, kraker ve günlük tüketim ürünleri için geniş kapasiteli profesyonel otomat çözümleri sunuyoruz.
+<h2 class="section-title">Otomat Makinesi Modellerimiz</h2>
+<p class="section-subtitle">
+İşletmenizin alanına ve kullanıcı yoğunluğuna uygun, modern ve yüksek kapasiteli otomat çözümlerimiz
 </p>
+
+<div class="machines-grid">
+
+<div class="machine-card">
+<div class="machine-img">
+<img src="makine-atistirmalik.jpg" alt="Atıştırmalık Otomat Makinesi">
 </div>
-
-<div class="card">
-<h3>🥤 Soğuk İçecek Otomatları</h3>
-<p>
-Gazlı içecekler, su, soğuk çaylar ve meyve suları için güvenilir otomat çözümleri sunuyoruz.
-</p>
-</div>
-
-<div class="card">
-<h3>🚚 Düzenli Dolum ve Ürün Tedariği</h3>
-<p>
-Planlı ziyaretler ve stok takibi ile kesintisiz ürün sürekliliği sağlıyoruz.
-</p>
-</div>
-
-<div class="card">
-<h3>🔧 Teknik Servis ve Bakım</h3>
-<p>
-Bakım, kontrol ve hızlı teknik destek hizmetleri sunuyoruz.
-</p>
-</div>
-
-<div class="card">
-<h3>☕ Kahve Otomatları</h3>
-<p>
-Kurumsal alanlar için pratik ve kaliteli sıcak içecek çözümleri.
-</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="stats">
-
-<div class="container">
-
-<div class="stats-grid">
-
+<div class="machine-body">
 <div>
-<h2>KKTC</h2>
-<p>Geneli Hizmet</p>
-</div>
-
-<div>
-<h2>7/24</h2>
-<p>Operasyon Takibi</p>
-</div>
-
-<div>
-<h2>%100</h2>
-<p>Planlı Dolum</p>
-</div>
-
-<div>
-<h2>Kurumsal</h2>
-<p>Çözüm Ortağı</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="section gray" id="kurumsal">
-
-<div class="container">
-
-<h2 class="section-title">
-Kurumsal Çözüm Ortağınız
-</h2>
-
-<p class="premium">
-Altınordu Otomat Gıda Ticaret Sanayi Ltd. olarak kamu kurumları, eğitim kuruluşları, fabrikalar, oteller ve işletmeler için profesyonel otomat çözümleri sunuyoruz. Kurulum, ürün tedariği, düzenli dolum ve teknik servis süreçlerini profesyonel operasyon anlayışıyla yönetiyoruz.
-</p>
-
-</div>
-
-</section>
-
-<section class="section">
-
-<div class="container">
-
-<h2 class="section-title">
-Operasyon Gücümüz
-</h2>
-
-<div class="cards">
-
-<div class="card">
-<h3>📦 Ürün Tedariği</h3>
+<span class="machine-badge">Yüksek Kapasite</span>
+<h3>Atıştırmalık Otomatı</h3>
 <p>
-Atıştırmalık ve içecek ürünlerinin düzenli tedariki.
+Çikolata, cips, bisküvi, kek, gofret ve kraker çeşitlerini taze ve düzenli şekilde sunan geniş raflı otomat sistemi.
 </p>
+<ul class="machine-features">
+<li>Sensörlü ürün düşürme garantisi</li>
+<li>Ayarlanabilir spiral raf yapısı</li>
+<li>LED iç aydınlatma ve düşük enerji tüketimi</li>
+</ul>
 </div>
-
-<div class="card">
-<h3>🚚 Planlı Dolum</h3>
-<p>
-Periyodik ziyaretlerle otomatların sürekli dolu tutulması.
-</p>
-</div>
-
-<div class="card">
-<h3>🔧 Teknik Servis</h3>
-<p>
-Bakım, kontrol ve teknik destek hizmetleri.
-</p>
-</div>
-
-<div class="card">
-<h3>📊 Operasyon Takibi</h3>
-<p>
-Makine performansı ve ürün sürekliliğinin düzenli takibi.
-</p>
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<section class="section" id="iletisim">
-
-<div class="container">
-
-<h2 class="section-title">
-İletişim
-</h2>
-
-<p style="text-align:center;">
-✉️ <a href="mailto:muhasebe@altinorduotomat.com" style="color:inherit;text-decoration:none;">muhasebe@altinorduotomat.com</a>
-</p>
-
-<p style="text-align:center;margin-top:15px;">
-📱 <a href="tel:+905391090006" style="color:inherit;text-decoration:none;">+90 539 109 00 06</a>
-</p>
-
-</div>
-
-</section>
-
-<footer>
-
-<h3>ALTINORDU OTOMAT</h3>
-
-<p>
-Altınordu Otomat Gıda Ticaret Sanayi Ltd.
-</p>
-
-<p>
-KKTC Genelinde Profesyonel Otomat Hizmetleri
-</p>
-
-<p>
-✉️ <a href="mailto:muhasebe@altinorduotomat.com">muhasebe@altinorduotomat.com</a>
-</p>
-
-<p>
-📱 <a href="tel:+905391090006">+90 539 109 00 06</a>
-</p>
-
-</footer>
-
-<a href="https://wa.me"
-target="_blank"
-class="whatsapp">
-WhatsApp
+<a href="https://wa.me?text=Atıştırmalık%20otomatı%20hakkında%20bilgi%20almak%20istiyorum" target="_blank" class="btn-outline">
+Bilgi ve Teklif Al
 </a>
+</div>
+</div>
 
-<script>
+<div class="machine-card">
+<div class="machine-img">
+<img src="makine-icecek.jpg" alt="Soğuk İçecek Otomat Makinesi">
+</div>
+<div class="machine-body">
+<div>
+<span class="machine-badge">İdeal Soğutma</span>
+<h3>Soğuk İçecek Otomatı</h3>
+<p>
+Pet şişe su, kutu gazlı içecekler, soğuk çay ve meyve sularını her zaman ideal soğuklukta sunan cam vitrinli otomat.
+</p>
+<ul class="machine-features">
+<li>Hızlı ve homojen soğutma sistemi</li>
+<li>Farklı şişe ve kutu boyutlarına uyum</li>
+<li>7/24 kesintisiz soğuk içecek erişimi</li>
+</ul>
+</div>
+<a href="https://wa.me?text=Soğuk%20içecek%20otomatı%20hakkında%20bilgi%20almak%20istiyorum" target="_blank" class="btn-outline">
+Bilgi ve Teklif Al
+</a>
+</div>
+</div>
 
-const hamburger=document.getElementById('hamburger');
-const nav=document.getElementById('navMenu');
-
-hamburger.addEventListener('click',()=>{
-nav.classList.toggle('active');
-});
-
-</script>
-
-</body>
-</html>
+<div class="machine-card">
+<div class="machine-img">
+<img src="makine-kahve.jpg" alt="Kahve ve Sıcak İçecek Otomat Makinesi">
+</div>
+<div class="machine-body">
+<div>
+<span class="machine-badge">Sıcak İçecek</span>
+<h3>Kahve ve Sıcak İçecek Otomatı</h3>
+<p>
