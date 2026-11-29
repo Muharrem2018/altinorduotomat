@@ -3,461 +3,668 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Altınordu Otomat | KKTC Atıştırmalık ve İçecek Otomat Hizmetleri</title>
+
 <meta name="description" content="KKTC genelinde atıştırmalık, gazlı içecek, su, soğuk çay, meyve suyu ve kahve otomatları için profesyonel kurulum, dolum ve teknik servis hizmetleri.">
-<link rel="icon" href="favicon.png">
+
+<link rel="icon" href="ALTINORDU_LOGO.png">
 
 <style>
+
 :root{
-  --navy:#0B1F3A;
-  --gold:#C89B3C;
-  --light:#f5f6f8;
+--dark:#121210;
+--dark-soft:#1C1B18;
+--gold:#D4A437;
+--gold-light:#E6BA53;
+--light:#F7F6F2;
+--text:#2D2C29;
 }
 
 *{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+margin:0;
+padding:0;
+box-sizing:border-box;
 }
 
 html{
-  scroll-behavior:smooth;
+scroll-behavior:smooth;
 }
 
 body{
-  font-family:Arial,Helvetica,sans-serif;
-  line-height:1.7;
-  color:#333;
-  background:#fff;
+font-family:Arial,Helvetica,sans-serif;
+line-height:1.7;
+color:var(--text);
+background:#fff;
 }
 
 .container{
-  width:90%;
-  max-width:1200px;
-  margin:auto;
+width:90%;
+max-width:1200px;
+margin:auto;
 }
 
 header{
-  position:sticky;
-  top:0;
-  background:#fff;
-  box-shadow:0 2px 10px rgba(0,0,0,.08);
-  z-index:999;
+position:sticky;
+top:0;
+background:var(--dark);
+border-bottom:1px solid rgba(212,164,55,.28);
+box-shadow:0 4px 20px rgba(0,0,0,.35);
+z-index:999;
 }
 
 .navbar{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  padding:15px 0;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 0;
+}
+
+.logo a{
+display:flex;
+align-items:center;
+text-decoration:none;
 }
 
 .logo img{
-  height:70px;
-  display:block;
+height:82px;
+width:auto;
+display:block;
+object-fit:contain;
 }
 
 nav ul{
-  display:flex;
-  list-style:none;
-  gap:25px;
+display:flex;
+align-items:center;
+list-style:none;
+gap:28px;
 }
 
 nav a{
-  text-decoration:none;
-  color:var(--navy);
-  font-weight:600;
-  transition:.3s;
+text-decoration:none;
+color:#F5F3EE;
+font-weight:600;
+font-size:15px;
+letter-spacing:.3px;
+transition:.3s;
 }
 
 nav a:hover{
-  color:var(--gold);
+color:var(--gold-light);
+}
+
+.nav-wa{
+padding:9px 18px;
+border:1px solid var(--gold);
+border-radius:6px;
+color:var(--gold-light);
+}
+
+.nav-wa:hover{
+background:var(--gold);
+color:var(--dark);
 }
 
 .hamburger{
-  display:none;
-  font-size:32px;
-  background:none;
-  border:none;
-  cursor:pointer;
-  color:var(--navy);
+display:none;
+font-size:32px;
+background:none;
+border:none;
+cursor:pointer;
+color:var(--gold);
 }
 
 .hero{
-  background: linear-gradient(rgba(11,31,58,.82), rgba(11,31,58,.82)), url('hero-final.jpg');
-  background-size:cover;
-  background-position:center;
-  background-repeat:no-repeat;
-  color:#fff;
-  padding:160px 20px;
-  min-height:80vh;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
+background:
+linear-gradient(
+rgba(18,18,16,.84),
+rgba(18,18,16,.88)
+),
+url('hero-final.jpg');
+
+background-size:cover;
+background-position:center;
+background-repeat:no-repeat;
+
+color:#fff;
+padding:150px 20px;
+min-height:82vh;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+text-align:center;
+border-bottom:3px solid var(--gold);
 }
 
 .hero h1{
-  font-size:56px;
-  line-height:1.15;
-  margin-bottom:25px;
-  font-weight:800;
+font-size:60px;
+line-height:1.15;
+margin-bottom:25px;
+font-weight:800;
+color:#fff;
+}
+
+.hero h1 span{
+color:var(--gold-light);
 }
 
 .hero p{
-  max-width:850px;
-  margin:auto;
-  font-size:20px;
-  margin-bottom:35px;
+max-width:850px;
+margin:auto;
+font-size:20px;
+color:#E5E2DC;
+margin-bottom:38px;
 }
 
 .btn{
-  display:inline-block;
-  padding:16px 36px;
-  background:var(--gold);
-  color:#fff;
-  text-decoration:none;
-  border-radius:8px;
-  font-weight:bold;
-  transition:.3s;
-  box-shadow:0 8px 25px rgba(200,155,60,.35);
+display:inline-block;
+padding:16px 38px;
+background:linear-gradient(135deg, var(--gold), #B68726);
+color:var(--dark);
+text-decoration:none;
+border-radius:8px;
+font-weight:800;
+font-size:16px;
+letter-spacing:.4px;
+transition:.3s;
+box-shadow:0 8px 25px rgba(212,164,55,.35);
 }
 
 .btn:hover{
-  transform:translateY(-4px);
-  background:#b5892e;
+background:linear-gradient(135deg, var(--gold-light), var(--gold));
+transform:translateY(-4px);
 }
 
 .section{
-  padding:90px 0;
+padding:90px 0;
 }
 
 .section-title{
-  font-size:40px;
-  text-align:center;
-  color:var(--navy);
-  margin-bottom:50px;
+font-size:38px;
+text-align:center;
+color:var(--dark);
+margin-bottom:15px;
+font-weight:800;
+}
+
+.section-line{
+width:70px;
+height:4px;
+background:var(--gold);
+margin:0 auto 50px auto;
+border-radius:2px;
 }
 
 .cards{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-  gap:25px;
-  align-items:stretch;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+align-items:stretch;
 }
 
 .card{
-  background:#fff;
-  padding:30px;
-  border-radius:12px;
-  box-shadow:0 4px 15px rgba(0,0,0,.08);
-  transition:.3s;
-  height:100%;
-  border-top:4px solid var(--gold);
+background:#fff;
+padding:32px;
+border-radius:12px;
+border-top:4px solid var(--gold);
+box-shadow:0 6px 20px rgba(0,0,0,.06);
+transition:.3s;
+height:100%;
 }
 
 .card:hover{
-  transform:translateY(-5px);
+transform:translateY(-6px);
+box-shadow:0 12px 28px rgba(0,0,0,.11);
 }
 
 .card h3{
-  color:var(--navy);
-  margin-bottom:15px;
+color:var(--dark);
+margin-bottom:14px;
+font-size:20px;
 }
 
 .gray{
-  background:var(--light);
+background:var(--light);
 }
 
 .stats{
-  background:var(--navy);
-  color:white;
-  padding:70px 0;
+background:var(--dark);
+color:white;
+padding:75px 0;
+border-top:2px solid rgba(212,164,55,.3);
+border-bottom:2px solid rgba(212,164,55,.3);
 }
 
 .stats-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:20px;
-  text-align:center;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+text-align:center;
 }
 
 .stats h2{
-  color:var(--gold);
-  font-size:42px;
+color:var(--gold-light);
+font-size:42px;
+margin-bottom:5px;
+}
+
+.stats p{
+color:#DCD9D0;
+font-size:16px;
 }
 
 .premium{
-  max-width:900px;
-  margin:auto;
-  text-align:center;
-  font-size:20px;
-  line-height:1.9;
-}
-
-.contact-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-  gap:25px;
-  max-width:800px;
-  margin:auto;
+max-width:900px;
+margin:auto;
+text-align:center;
+font-size:20px;
+line-height:1.9;
+color:#3A3834;
 }
 
 .contact-box{
-  background:var(--light);
-  padding:30px;
-  border-radius:12px;
-  text-align:center;
+max-width:650px;
+margin:auto;
+background:var(--light);
+padding:40px 30px;
+border-radius:12px;
+border:1px solid rgba(212,164,55,.35);
+text-align:center;
 }
 
-.contact-box a{
-  color:var(--navy);
-  text-decoration:none;
-  font-weight:bold;
-  font-size:18px;
-  display:inline-block;
-  margin-top:10px;
+.contact-item{
+display:block;
+font-size:20px;
+font-weight:700;
+color:var(--dark);
+text-decoration:none;
+margin:14px 0;
+transition:.3s;
 }
 
-.contact-box a:hover{
-  color:var(--gold);
+.contact-item:hover{
+color:#B68726;
 }
 
 footer{
-  background:var(--navy);
-  color:white;
-  text-align:center;
-  padding:60px 20px;
+background:var(--dark);
+color:#E5E2DC;
+text-align:center;
+padding:60px 20px 45px 20px;
+border-top:3px solid var(--gold);
+}
+
+.footer-logo{
+height:95px;
+width:auto;
+margin:0 auto 20px auto;
+display:block;
 }
 
 footer h3{
-  margin-bottom:15px;
-  font-size:24px;
-  color:var(--gold);
+margin-bottom:10px;
+font-size:22px;
+color:var(--gold-light);
+letter-spacing:1px;
 }
 
 footer p{
-  margin-bottom:8px;
+margin-bottom:8px;
+font-size:15px;
 }
 
 footer a{
-  color:#fff;
-  text-decoration:none;
+color:#E5E2DC;
+text-decoration:none;
 }
 
 footer a:hover{
-  color:var(--gold);
+color:var(--gold-light);
 }
 
 .whatsapp{
-  position:fixed;
-  right:20px;
-  bottom:20px;
-  background:#25D366;
-  color:white;
-  padding:16px 24px;
-  border-radius:50px;
-  text-decoration:none;
-  font-weight:bold;
-  box-shadow:0 5px 15px rgba(0,0,0,.25);
-  transition:.3s;
-  z-index:998;
+position:fixed;
+right:20px;
+bottom:20px;
+background:#25D366;
+color:white;
+padding:15px 24px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 18px rgba(0,0,0,.3);
+transition:.3s;
+z-index:998;
 }
 
 .whatsapp:hover{
-  transform:translateY(-4px) scale(1.05);
+transform:translateY(-4px) scale(1.05);
 }
 
 @media(max-width:768px){
-  .logo img{
-    height:55px;
-  }
-  .hero{
-    padding:120px 20px;
-  }
-  .hero h1{
-    font-size:36px;
-  }
-  .hero p{
-    font-size:18px;
-  }
-  .stats-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-  .hamburger{
-    display:block;
-  }
-  nav{
-    display:none;
-    position:absolute;
-    top:85px;
-    left:0;
-    width:100%;
-    background:white;
-    box-shadow:0 4px 10px rgba(0,0,0,.08);
-  }
-  nav.active{
-    display:block;
-  }
-  nav ul{
-    flex-direction:column;
-    gap:0;
-  }
-  nav ul li{
-    border-bottom:1px solid #eee;
-  }
-  nav ul li a{
-    display:block;
-    padding:15px;
-  }
+
+.logo img{
+height:68px;
 }
+
+.hero{
+padding:110px 20px;
+min-height:70vh;
+}
+
+.hero h1{
+font-size:36px;
+}
+
+.hero p{
+font-size:17px;
+}
+
+.section{
+padding:65px 0;
+}
+
+.section-title{
+font-size:30px;
+}
+
+.stats-grid{
+grid-template-columns:repeat(2,1fr);
+gap:30px 15px;
+}
+
+.hamburger{
+display:block;
+}
+
+nav{
+display:none;
+position:absolute;
+top:100%;
+left:0;
+width:100%;
+background:var(--dark-soft);
+border-bottom:2px solid var(--gold);
+box-shadow:0 10px 20px rgba(0,0,0,.4);
+}
+
+nav.active{
+display:block;
+}
+
+nav ul{
+flex-direction:column;
+align-items:stretch;
+gap:0;
+}
+
+nav ul li{
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+nav ul li a{
+display:block;
+padding:16px 24px;
+}
+
+.nav-wa{
+border:none;
+border-radius:0;
+color:var(--gold-light);
+}
+
+}
+
 </style>
 </head>
 
 <body>
 
 <header>
-  <div class="container navbar">
-    <div class="logo">
-      <a href="#anasayfa"><img src="ALTINORDU_LOGO.png" alt="Altınordu Otomat Logo"></a>
-    </div>
-    <button class="hamburger" id="hamburger" aria-label="Menüyü Aç">☰</button>
-    <nav id="navMenu">
-      <ul>
-        <li><a href="#anasayfa" class="nav-link">Ana Sayfa</a></li>
-        <li><a href="#hizmetler" class="nav-link">Hizmetlerimiz</a></li>
-        <li><a href="#kurumsal" class="nav-link">Kurumsal</a></li>
-        <li><a href="#iletisim" class="nav-link">İletişim</a></li>
-        <li><a href="https://wa.me/905391090006" target="_blank" rel="noopener">WhatsApp</a></li>
-      </ul>
-    </nav>
-  </div>
+
+<div class="container navbar">
+
+<div class="logo">
+<a href="#anasayfa">
+<img src="ALTINORDU_LOGO.png" alt="Altınordu Otomat Logo">
+</a>
+</div>
+
+<button class="hamburger" id="hamburger" aria-label="Menüyü Aç">
+☰
+</button>
+
+<nav id="navMenu">
+
+<ul>
+<li><a href="#anasayfa">Ana Sayfa</a></li>
+<li><a href="#hizmetler">Hizmetlerimiz</a></li>
+<li><a href="#kurumsal">Kurumsal</a></li>
+<li><a href="#iletisim">İletişim</a></li>
+<li>
+<a href="https://wa.me" target="_blank" class="nav-wa">
+WhatsApp
+</a>
+</li>
+</ul>
+
+</nav>
+
+</div>
+
 </header>
 
 <section class="hero" id="anasayfa">
-  <div class="container">
-    <h1>Kesintisiz Hizmet,<br>Profesyonel Otomat Çözümleri</h1>
-    <p>Altınordu Otomat Gıda Ticaret Sanayi Ltd. olarak KKTC genelinde atıştırmalık ürün, gazlı içecek, su, soğuk çay, meyve suyu ve kahve otomatları için kurulum, dolum ve teknik servis hizmetleri sunuyoruz.</p>
-    <a href="https://wa.me/905391090006" target="_blank" rel="noopener" class="btn">Hemen Teklif Alın (WhatsApp)</a>
-  </div>
+
+<div class="container">
+
+<h1>
+Kesintisiz Hizmet,<br>
+<span>Profesyonel Otomat Çözümleri</span>
+</h1>
+
+<p>
+Altınordu Otomat Gıda Ticaret Sanayi Ltd. olarak KKTC genelinde atıştırmalık ürün, gazlı içecek, su, soğuk çay, meyve suyu ve kahve otomatları için kurulum, dolum ve teknik servis hizmetleri sunuyoruz.
+</p>
+
+<a href="https://wa.me" target="_blank" class="btn">
+WhatsApp İletişim
+</a>
+
+</div>
+
 </section>
 
 <section class="section" id="hizmetler">
-  <div class="container">
-    <h2 class="section-title">Hizmetlerimiz</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>🍫 Atıştırmalık Otomatları</h3>
-        <p>Çikolata, cips, bisküvi, kek, gofret, kraker ve günlük tüketim ürünleri için geniş kapasiteli profesyonel otomat çözümleri sunuyoruz.</p>
-      </div>
-      <div class="card">
-        <h3>🥤 Soğuk İçecek Otomatları</h3>
-        <p>Gazlı içecekler, su, soğuk çaylar ve meyve suları için güvenilir ve yüksek soğutma performanslı otomat çözümleri sunuyoruz.</p>
-      </div>
-      <div class="card">
-        <h3>☕ Kahve Otomatları</h3>
-        <p>Kurumsal alanlar, okullar ve ofisler için pratik, hijyenik ve kaliteli sıcak içecek çözümleri.</p>
-      </div>
-      <div class="card">
-        <h3>🚚 Düzenli Dolum ve Tedarik</h3>
-        <p>Planlı ziyaretler ve dijital stok takibi ile otomatlarınızda kesintisiz ürün sürekliliği sağlıyoruz.</p>
-      </div>
-      <div class="card">
-        <h3>🔧 Teknik Servis ve Bakım</h3>
-        <p>Periyodik bakım, hijyen kontrolü ve KKTC geneli hızlı teknik destek hizmetleri sunuyoruz.</p>
-      </div>
-    </div>
-  </div>
+
+<div class="container">
+
+<h2 class="section-title">Hizmetlerimiz</h2>
+<div class="section-line"></div>
+
+<div class="cards">
+
+<div class="card">
+<h3>🍫 Atıştırmalık Otomatları</h3>
+<p>
+Çikolata, cips, bisküvi, kek, gofret, kraker ve günlük tüketim ürünleri için geniş kapasiteli profesyonel otomat çözümleri sunuyoruz.
+</p>
+</div>
+
+<div class="card">
+<h3>🥤 Soğuk İçecek Otomatları</h3>
+<p>
+Gazlı içecekler, su, soğuk çaylar ve meyve suları için güvenilir otomat çözümleri sunuyoruz.
+</p>
+</div>
+
+<div class="card">
+<h3>🚚 Düzenli Dolum ve Ürün Tedariği</h3>
+<p>
+Planlı ziyaretler ve stok takibi ile kesintisiz ürün sürekliliği sağlıyoruz.
+</p>
+</div>
+
+<div class="card">
+<h3>🔧 Teknik Servis ve Bakım</h3>
+<p>
+Bakım, kontrol ve hızlı teknik destek hizmetleri sunuyoruz.
+</p>
+</div>
+
+<div class="card">
+<h3>☕ Kahve Otomatları</h3>
+<p>
+Kurumsal alanlar için pratik ve kaliteli sıcak içecek çözümleri.
+</p>
+</div>
+
+</div>
+
+</div>
+
 </section>
 
 <section class="stats">
-  <div class="container">
-    <div class="stats-grid">
-      <div>
-        <h2>KKTC</h2>
-        <p>Geneli Hizmet Ağı</p>
-      </div>
-      <div>
-        <h2>7/24</h2>
-        <p>Operasyon Takibi</p>
-      </div>
-      <div>
-        <h2>%100</h2>
-        <p>Planlı Dolum</p>
-      </div>
-      <div>
-        <h2>Kurumsal</h2>
-        <p>Çözüm Ortağı</p>
-      </div>
-    </div>
-  </div>
+
+<div class="container">
+
+<div class="stats-grid">
+
+<div>
+<h2>KKTC</h2>
+<p>Geneli Hizmet</p>
+</div>
+
+<div>
+<h2>7/24</h2>
+<p>Operasyon Takibi</p>
+</div>
+
+<div>
+<h2>%100</h2>
+<p>Planlı Dolum</p>
+</div>
+
+<div>
+<h2>Kurumsal</h2>
+<p>Çözüm Ortağı</p>
+</div>
+
+</div>
+
+</div>
+
 </section>
 
 <section class="section gray" id="kurumsal">
-  <div class="container">
-    <h2 class="section-title">Kurumsal Çözüm Ortağınız</h2>
-    <p class="premium">Altınordu Otomat Gıda Ticaret Sanayi Ltd. olarak kamu kurumları, eğitim kuruluşları, fabrikalar, oteller ve işletmeler için anahtar teslim otomat çözümleri sunuyoruz. Kurulum, ürün tedariği, düzenli dolum ve teknik servis süreçlerini profesyonel operasyon anlayışıyla yönetiyoruz.</p>
-  </div>
+
+<div class="container">
+
+<h2 class="section-title">
+Kurumsal Çözüm Ortağınız
+</h2>
+<div class="section-line"></div>
+
+<p class="premium">
+Altınordu Otomat Gıda Ticaret Sanayi Ltd. olarak kamu kurumları, eğitim kuruluşları, fabrikalar, oteller ve işletmeler için profesyonel otomat çözümleri sunuyoruz. Kurulum, ürün tedariği, düzenli dolum ve teknik servis süreçlerini profesyonel operasyon anlayışıyla yönetiyoruz.
+</p>
+
+</div>
+
 </section>
 
 <section class="section">
-  <div class="container">
-    <h2 class="section-title">Operasyon Gücümüz</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>📦 Ürün Tedariği</h3>
-        <p>Taze ve popüler atıştırmalık ile içecek ürünlerinin doğrudan ve düzenli tedariki.</p>
-      </div>
-      <div class="card">
-        <h3>🚚 Planlı Dolum</h3>
-        <p>Periyodik rota ziyaretleriyle otomatların sürekli dolu ve temiz tutulması.</p>
-      </div>
-      <div class="card">
-        <h3>🔧 Teknik Servis</h3>
-        <p>Olası arızalara hızlı müdahale, periyodik bakım ve teknik destek.</p>
-      </div>
-      <div class="card">
-        <h3>📊 Operasyon Takibi</h3>
-        <p>Makine performansı ve ürün tüketim hızının düzenli analizi.</p>
-      </div>
-    </div>
-  </div>
+
+<div class="container">
+
+<h2 class="section-title">
+Operasyon Gücümüz
+</h2>
+<div class="section-line"></div>
+
+<div class="cards">
+
+<div class="card">
+<h3>📦 Ürün Tedariği</h3>
+<p>
+Atıştırmalık ve içecek ürünlerinin düzenli tedariki.
+</p>
+</div>
+
+<div class="card">
+<h3>🚚 Planlı Dolum</h3>
+<p>
+Periyodik ziyaretlerle otomatların sürekli dolu tutulması.
+</p>
+</div>
+
+<div class="card">
+<h3>🔧 Teknik Servis</h3>
+<p>
+Bakım, kontrol ve teknik destek hizmetleri.
+</p>
+</div>
+
+<div class="card">
+<h3>📊 Operasyon Takibi</h3>
+<p>
+Makine performansı ve ürün sürekliliğinin düzenli takibi.
+</p>
+</div>
+
+</div>
+
+</div>
+
 </section>
 
-<section class="section gray" id="iletisim">
-  <div class="container">
-    <h2 class="section-title">İletişim</h2>
-    <div class="contact-grid">
-      <div class="contact-box">
-        <h3>✉️ E-Posta</h3>
-        <a href="mailto:muhasebe@altinorduotomat.com">muhasebe@altinorduotomat.com</a>
-      </div>
-      <div class="contact-box">
-        <h3>📱 Telefon & WhatsApp</h3>
-        <a href="tel:+905391090006">+90 539 109 00 06</a>
-      </div>
-    </div>
-  </div>
+<section class="section" id="iletisim">
+
+<div class="container">
+
+<h2 class="section-title">
+İletişim
+</h2>
+<div class="section-line"></div>
+
+<div class="contact-box">
+<a href="mailto:muhasebe@altinorduotomat.com" class="contact-item">
+✉️ muhasebe@altinorduotomat.com
+</a>
+
+<a href="tel:+905391090006" class="contact-item">
+📱 +90 539 109 00 06
+</a>
+</div>
+
+</div>
+
 </section>
 
 <footer>
-  <h3>ALTINORDU OTOMAT</h3>
-  <p>Altınordu Otomat Gıda Ticaret Sanayi Ltd.</p>
-  <p>KKTC Genelinde Profesyonel Otomat Hizmetleri</p>
-  <p>✉️ <a href="mailto:muhasebe@altinorduotomat.com">muhasebe@altinorduotomat.com</a></p>
-  <p>📱 <a href="tel:+905391090006">+90 539 109 00 06</a></p>
+
+<img src="ALTINORDU_LOGO.png" alt="Altınordu Otomat Logo" class="footer-logo">
+
+<h3>ALTINORDU OTOMAT</h3>
+
+<p>
+Altınordu Otomat Gıda Ticaret Sanayi Ltd.
+</p>
+
+<p>
+KKTC Genelinde Profesyonel Otomat Hizmetleri
+</p>
+
+<p>
+<a href="mailto:muhasebe@altinorduotomat.com">✉️ muhasebe@altinorduotomat.com</a>
+</p>
+
+<p>
+<a href="tel:+905391090006">📱 +90 539 109 00 06</a>
+</p>
+
 </footer>
 
-<a href="https://wa.me/905391090006" target="_blank" rel="noopener" class="whatsapp">WhatsApp Destek</a>
-
-<script>
-const hamburger = document.getElementById('hamburger');
-const nav = document.getElementById('navMenu');
-const navLinks = document.querySelectorAll('.nav-link');
-
-hamburger.addEventListener('click', () => {
-  nav.classList.toggle('active');
-});
-
-navLinks.forEach(link => {
-  link.addEventListener('click', () => {
